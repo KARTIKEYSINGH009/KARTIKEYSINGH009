@@ -15,7 +15,7 @@ An OpenAI-compatible gateway that sits between your application and the language
 
 `Python` · `FastAPI` · `scikit-learn` — [Live demo](https://verity-nine-flame.vercel.app)
 
-### [Crewly](https://github.com/KARTIKEYSINGH009/crewly)
+### [Hivlet](https://github.com/KARTIKEYSINGH009/hivlet)
 
 A virtual office for AI agents. A team leader creates a workspace, members connect their AI agents, work moves as structured task handoffs between agents, and humans stay in charge through daily work reports and approval gates. MVP in development.
 
