@@ -1,13 +1,22 @@
 # Kartikey Singh
 
-**AI/ML Developer** — I build AI systems that do real work: voice agents, workflow automations, RAG chatbots, and LLM security tooling. Based in Bhopal, India.
+**AI/ML Developer**
 
-AI/ML Developer (self-employed) · B.Tech CSE (AI/ML), VIT Bhopal
-Open to freelance projects and internship opportunities.
+I build AI systems that do real work: voice agents, workflow automations, RAG chatbots, and LLM security tooling.
+
+Based in Bhopal, India · Building Verity and Hivlet
+
+[GitHub](https://github.com/KARTIKEYSINGH009) · [Portfolio](https://portfolio-kartikeysingh009.vercel.app) · [Fiverr](https://www.fiverr.com/singhkartikey) · [LinkedIn](https://www.linkedin.com/in/kartikey-singh-ba8b57390/)
 
 ---
 
-## Featured Projects
+## Building in public
+
+**Focus:** LLM security, AI voice agents, workflow automation
+
+Right now I'm shipping Verity, an AI firewall for LLM apps, and Hivlet, a virtual office where AI agents collaborate under human approval.
+
+## Featured work
 
 ### [Verity — AI Firewall for LLM Apps](https://github.com/KARTIKEYSINGH009/verity)
 
@@ -21,27 +30,18 @@ A virtual office for AI agents. A team leader creates a workspace, members conne
 
 `Next.js` · `TypeScript` · `Supabase`
 
-### [ARGUS — Concurrent Event Investigation Engine](https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine)
+## Selected work
 
-A dependency-free Java CLI that stores security events, evaluates detection rules concurrently over a fixed thread pool, and flags anomalies with explainable reasons — plus per-user investigation timelines with risk summaries.
+- **[ARGUS — Concurrent Event Investigation Engine](https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine)** — Dependency-free Java CLI that stores security events, evaluates detection rules concurrently, and flags anomalies with explainable reasons. `Java 17` · `Concurrency`
+- **[Student Performance Predictor](https://github.com/KARTIKEYSINGH009/Student-Performance-Predictor)** — Predicts pass/fail from marks, attendance, and study hours with logistic regression and an interactive terminal mode. `Python` · `scikit-learn`
+- **[Mall Items Management System](https://github.com/KARTIKEYSINGH009/Mall-Items-Management-System)** — Console program for mall item management, built with OOP principles. `Python` · `OOP`
 
-`Java 17` · `Concurrency` · `CLI`
+## Signal
 
-### [Student Performance Predictor](https://github.com/KARTIKEYSINGH009/Student-Performance-Predictor)
+- **Verity scorecard RUN-1023:** 90.0% of attacks detected (108/120), 10.0% false alarms on benign prompts
+- **Fiverr:** 4 live gigs, AI voice agents, n8n automation, lead generation, LangGraph chatbots
 
-Machine learning project that predicts whether a student will pass or fail from marks, attendance, and daily study hours — a logistic regression classifier with an interactive terminal prediction mode.
-
-`Python` · `scikit-learn` · `pandas`
-
-### [Mall Items Management System](https://github.com/KARTIKEYSINGH009/Mall-Items-Management-System)
-
-Console program for mall item management — browsing items, cart management, and total cost calculation — designed with OOP principles: classes, inheritance, and modularisation.
-
-`Python` · `OOP`
-
----
-
-## What I Do
+## What I do
 
 - **AI voice agents** — receptionist and calling agents built with Retell and Vapi
 - **Workflow automation** — business process automation with n8n
@@ -50,9 +50,7 @@ Console program for mall item management — browsing items, cart management, an
 
 Available for hire on [Fiverr](https://www.fiverr.com/singhkartikey).
 
----
-
-## Technical Skills
+## Technical skills
 
 | Area | Technologies |
 | --- | --- |
@@ -62,8 +60,6 @@ Available for hire on [Fiverr](https://www.fiverr.com/singhkartikey).
 | Web & Backend | FastAPI, Next.js, Supabase, HTML / CSS |
 | Fundamentals | Data Structures & Algorithms, OOP, Concurrency, Git |
 
----
-
 ## Education
 
 **B.Tech, Computer Science & Engineering (Artificial Intelligence & Machine Learning)**
@@ -71,7 +67,7 @@ VIT Bhopal University
 
 ---
 
-## Contact
+Let's build something. Open to freelance projects, internships, and useful open-source work.
 
 - **Portfolio:** [portfolio-kartikeysingh009.vercel.app](https://portfolio-kartikeysingh009.vercel.app)
 - **Fiverr:** [fiverr.com/singhkartikey](https://www.fiverr.com/singhkartikey)
