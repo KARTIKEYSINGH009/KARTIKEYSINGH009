@@ -1,75 +1,115 @@
-# Kartikey Singh
+<div align="center">
 
-**AI/ML Developer**
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · kartikeysingh009</sub></p>
+<h1>Kartikey Singh</h1>
+<h2>AI/ML Developer</h2>
+<p>AI/ML Developer — I build AI systems that do real work: voice agents, workflow automations, RAG chatbots, and LLM security tooling.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in VIT BHOPAL UNIVERSITY</sub></p>
+<p><a href="https://github.com/kartikeysingh009">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/231065061?u=8c906ff8e513991fd3fc26862cc0236353545352&amp;v=4" width="180" alt="Kartikey Singh GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-I build AI systems that do real work: voice agents, workflow automations, RAG chatbots, and LLM security tooling.
+<h2>What teams can evaluate quickly</h2>
 
-Based in Bhopal, India · Building Verity and Hivlet
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>AI/ML Developer · TypeScript · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>281 contributions · 26 active days</p></td>
+</tr>
+</table>
 
-[GitHub](https://github.com/KARTIKEYSINGH009) · [Portfolio](https://portfolio-kartikeysingh009.vercel.app) · [Fiverr](https://www.fiverr.com/singhkartikey) · [LinkedIn](https://www.linkedin.com/in/kartikey-singh-ba8b57390/)
+<p><sub>AI/ML Developer — I build AI systems that do real work: voice agents, workflow automations, RAG chatbots, and LLM security tooling.</sub></p>
 
----
+<h2>Proof at a glance</h2>
 
-## Building in public
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>281</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-**Focus:** LLM security, AI voice agents, workflow automation
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Kartikey Singh GitHub proof metrics" />
+</picture>
+</p>
 
-Right now I'm shipping Verity, an AI firewall for LLM apps, and Hivlet, a virtual office where AI agents collaborate under human approval.
+<h2>Selected work</h2>
 
-## Featured work
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&repos=kartikeysingh009%2Fhivlet%2Ckartikeysingh009%2Fverity%2Ckartikeysingh009%2FPortfolio%2Ckartikeysingh009%2FARGUS-Concurrent-Event-Investigation-Engine&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&repos=kartikeysingh009%2Fhivlet%2Ckartikeysingh009%2Fverity%2Ckartikeysingh009%2FPortfolio%2Ckartikeysingh009%2FARGUS-Concurrent-Event-Investigation-Engine&v=recruiter-projects-1&mode=dark" width="100%" alt="Kartikey Singh selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/KARTIKEYSINGH009/hivlet">hivlet</a></h3>
+<p>Virtual office for AI agents: workspaces, agent collaboration, task handoffs, and human-verified daily reports.</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/KARTIKEYSINGH009/hivlet">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-### [Verity — AI Firewall for LLM Apps](https://github.com/KARTIKEYSINGH009/verity)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/verity">verity</a></h3><p>Verity - AI firewall: eval, guardrails and observability for LLM apps in production</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/Portfolio">Portfolio</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine">ARGUS-Concurrent-Event-Investigation-Engine</a></h3><p>Java CLI project for concurrent event investigation and explainable anomaly detection.</p><p><sub>Java · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-An OpenAI-compatible gateway that sits between your application and the language model. Incoming prompts are screened for prompt-injection and jailbreak attempts (eleven heuristic rules layered with a trained Naive Bayes classifier), outgoing answers are graded for faithfulness by an LLM judge, business policies are enforced on both sides of the call, and every request is written to a trace log.
+<h2>Technical toolkit</h2>
 
-`Python` · `FastAPI` · `scikit-learn` — [Live demo](https://verity-nine-flame.vercel.app)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Kartikey Singh technology stack" />
+</picture>
+</p>
 
-### [Hivlet](https://github.com/KARTIKEYSINGH009/hivlet)
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>37% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>28% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>22% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>9% of public code</sub></td>
+<td width="20%" align="center"><strong>PLpgSQL</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
 
-A virtual office for AI agents. A team leader creates a workspace, members connect their AI agents, work moves as structured task handoffs between agents, and humans stay in charge through daily work reports and approval gates. MVP in development.
+<h2>Consistency signal</h2>
 
-`Next.js` · `TypeScript` · `Supabase`
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=kartikeysingh009&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231065061%3Fu%3D8c906ff8e513991fd3fc26862cc0236353545352%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Kartikey Singh contribution activity" />
+</picture>
+</p>
 
-## Selected work
+<hr />
 
-- **[ARGUS — Concurrent Event Investigation Engine](https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine)** — Dependency-free Java CLI that stores security events, evaluates detection rules concurrently, and flags anomalies with explainable reasons. `Java 17` · `Concurrency`
-- **[Student Performance Predictor](https://github.com/KARTIKEYSINGH009/Student-Performance-Predictor)** — Predicts pass/fail from marks, attendance, and study hours with logistic regression and an interactive terminal mode. `Python` · `scikit-learn`
-- **[Mall Items Management System](https://github.com/KARTIKEYSINGH009/Mall-Items-Management-System)** — Console program for mall item management, built with OOP principles. `Python` · `OOP`
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/kartikeysingh009">GitHub</a></td>
+</tr>
+</table>
 
-## Signal
-
-- **Verity scorecard RUN-1023:** 90.0% of attacks detected (108/120), 10.0% false alarms on benign prompts
-- **Fiverr:** 4 live gigs, AI voice agents, n8n automation, lead generation, LangGraph chatbots
-
-## What I do
-
-- **AI voice agents** — receptionist and calling agents built with Retell and Vapi
-- **Workflow automation** — business process automation with n8n
-- **RAG chatbots** — chatbots that answer from your website and documents, built with LangChain
-- **LLM security & evaluation** — guardrails, faithfulness grading, and observability (see Verity)
-
-Available for hire on [Fiverr](https://www.fiverr.com/singhkartikey).
-
-## Technical skills
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, Java, C++, TypeScript |
-| AI / ML | scikit-learn, pandas, NumPy, LangChain, RAG, LLM evaluation |
-| Voice & Automation | Retell AI, Vapi, n8n, REST APIs |
-| Web & Backend | FastAPI, Next.js, Supabase, HTML / CSS |
-| Fundamentals | Data Structures & Algorithms, OOP, Concurrency, Git |
-
-## Education
-
-**B.Tech, Computer Science & Engineering (Artificial Intelligence & Machine Learning)**
-VIT Bhopal University
-
----
-
-Let's build something. Open to freelance projects, internships, and useful open-source work.
-
-- **Portfolio:** [portfolio-kartikeysingh009.vercel.app](https://portfolio-kartikeysingh009.vercel.app)
-- **Fiverr:** [fiverr.com/singhkartikey](https://www.fiverr.com/singhkartikey)
-- **LinkedIn:** [linkedin.com/in/kartikey-singh-ba8b57390](https://www.linkedin.com/in/kartikey-singh-ba8b57390/)
-- **HackerRank:** [hackerrank.com/profile/kartikey11015](https://www.hackerrank.com/profile/kartikey11015/)
+<p align="center"><sub>Kartikey Singh · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
