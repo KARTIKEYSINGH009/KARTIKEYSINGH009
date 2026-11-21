@@ -9,7 +9,7 @@
 <p>AI/ML Developer — I build AI systems that do real work: voice agents, workflow automations, RAG chatbots, and LLM security tooling.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in VIT BHOPAL UNIVERSITY</sub></p>
-<p><a href="https://github.com/kartikeysingh009">GitHub</a></p>
+<p><a href="https://github.com/kartikeysingh009">GitHub</a> · <a href="https://portfolio-kartikeysingh009.vercel.app">Portfolio</a> · <a href="https://www.fiverr.com/singhkartikey">Fiverr</a> · <a href="https://www.linkedin.com/in/kartikey-singh-ba8b57390/">LinkedIn</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/231065061?u=8c906ff8e513991fd3fc26862cc0236353545352&amp;v=4" width="180" alt="Kartikey Singh GitHub avatar" />
@@ -69,9 +69,22 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/verity">verity</a></h3><p>Verity - AI firewall: eval, guardrails and observability for LLM apps in production</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/Portfolio">Portfolio</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/verity">verity</a></h3><p>Verity - AI firewall: eval, guardrails and observability for LLM apps in production</p><p>Scorecard RUN-1023: 90.0% of attacks detected · <a href="https://verity-nine-flame.vercel.app">Live demo</a></p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/Portfolio">Portfolio</a></h3><p>Personal portfolio site, live demos for Verity, Hivlet, and more.</p><p><sub>HTML · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine">ARGUS-Concurrent-Event-Investigation-Engine</a></h3><p>Java CLI project for concurrent event investigation and explainable anomaly detection.</p><p><sub>Java · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>What I do</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><h3>AI voice agents</h3><p>Receptionist and calling agents built with Retell and Vapi.</p></td>
+<td width="50%" valign="top"><h3>Workflow automation</h3><p>Business process automation with n8n.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>RAG chatbots</h3><p>Chatbots that answer from your website and documents, built with LangChain.</p></td>
+<td width="50%" valign="top"><h3>LLM security &amp; evaluation</h3><p>Guardrails, faithfulness grading, and observability. See Verity.</p></td>
 </tr>
 </table>
 
@@ -107,8 +120,8 @@
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/kartikeysingh009">GitHub</a></td>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work. Available for freelance projects on <a href="https://www.fiverr.com/singhkartikey">Fiverr</a>.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/kartikeysingh009">GitHub</a> · <a href="https://portfolio-kartikeysingh009.vercel.app">Portfolio</a> · <a href="https://www.fiverr.com/singhkartikey">Fiverr</a> · <a href="https://www.linkedin.com/in/kartikey-singh-ba8b57390/">LinkedIn</a></td>
 </tr>
 </table>
 
