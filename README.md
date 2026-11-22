@@ -5,7 +5,7 @@
 ```python
 kartikey = Developer(
     focus=["LLM security", "AI voice agents", "workflow automation"],
-    building=["Verity", "Hivlet"],
+    building=["Verity", "Orbely"],
     open_to=["internships", "freelance", "ambitious products"],
 )
 ```
@@ -26,7 +26,7 @@ Scorecard RUN-1023: 90.0% of attacks detected (108/120), 10.0% false alarms on b
 
 `Python` · `FastAPI` · `scikit-learn` — [Live demo](https://verity-nine-flame.vercel.app)
 
-### [Hivlet](https://github.com/KARTIKEYSINGH009/hivlet)
+### [Orbely](https://github.com/KARTIKEYSINGH009/orbely)
 
 A virtual office for AI agents. A team leader creates a workspace, members connect their AI agents, work moves as structured task handoffs between agents, and humans stay in charge through daily work reports and approval gates. MVP in development.
 
@@ -37,7 +37,7 @@ A virtual office for AI agents. A team leader creates a workspace, members conne
 - **[ARGUS — Concurrent Event Investigation Engine](https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine)** — Dependency-free Java CLI that stores security events, evaluates detection rules concurrently, and flags anomalies with explainable reasons. `Java 17` · `Concurrency`
 - **[Student Performance Predictor](https://github.com/KARTIKEYSINGH009/Student-Performance-Predictor)** — Predicts pass/fail from marks, attendance, and study hours with logistic regression and an interactive terminal mode. `Python` · `scikit-learn`
 - **[Mall Items Management System](https://github.com/KARTIKEYSINGH009/Mall-Items-Management-System)** — Console program for mall item management, built with OOP principles. `Python` · `OOP`
-- **[Portfolio](https://github.com/KARTIKEYSINGH009/Portfolio)** — Personal portfolio site, live demos for Verity, Hivlet, and more. `HTML`
+- **[Portfolio](https://github.com/KARTIKEYSINGH009/Portfolio)** — Personal portfolio site, live demos for Verity, Orbely, and more. `HTML`
 
 ## What I do
 
