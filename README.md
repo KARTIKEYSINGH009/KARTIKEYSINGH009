@@ -4,19 +4,31 @@
 
 ```python
 kartikey = Developer(
-    focus=["LLM security", "AI voice agents", "workflow automation"],
-    building=["Verity", "Orbely"],
+    focus=["automotive AI", "LLM security", "AI voice agents", "workflow automation"],
+    building=["AeroSurrogate", "PitWall AI", "Verity", "Orbely"],
     open_to=["internships", "freelance", "ambitious products"],
 )
 ```
 
-I build AI systems that do real work: voice agents, workflow automations, RAG chatbots, and LLM security tooling.
+I build AI systems that do real work: automotive AI, F1 race strategy, LLM security, multi-agent platforms, voice agents, and workflow automation.
 
-Based in Bhopal, India · [Portfolio](https://portfolio-kartikeysingh009.vercel.app) · [Fiverr](https://www.fiverr.com/singhkartikey) · [LinkedIn](https://www.linkedin.com/in/kartikey-singh-ba8b57390/)
+Based in Bhopal, India · [Portfolio](https://portfolio-kartikeysingh009.vercel.app) · [Fiverr](https://www.fiverr.com/singhkartikey) · [LinkedIn](https://www.linkedin.com/in/kartikeysingh-ks07/)
 
 ---
 
 ## Featured work
+
+### [AeroSurrogate — Physics-Informed ML Surrogate for Car Drag](https://github.com/KARTIKEYSINGH009/aerosurrogate)
+
+A machine-learning surrogate that predicts a car's drag coefficient (Cd) from 23 geometry parameters. Per-body LightGBM route, test MAE 0.0077 and R² 0.79 on a 559-design held-out split, trained on 4,051 DrivAerNet++ CFD designs. Live web app with hybrid inference at 0.21 ms.
+
+`Python` · `LightGBM` · `PyTorch` · `ONNX` · `FastAPI` — [Live site](https://aerosurrogate.vercel.app)
+
+### [PitWall AI — Open Monte Carlo F1 Race Strategist](https://github.com/KARTIKEYSINGH009/pitwall-ai)
+
+An open Monte Carlo strategist that simulates pit strategy over 5,000 rollouts per Grand Prix and scores every call honestly against real race results. v0.1.0 public, 26 tests passing; v0.2 in progress, fitting tyre degradation from real OpenF1 data.
+
+`Python` · `NumPy` · `Pandas` · `Streamlit`
 
 ### [Verity — AI Firewall for LLM Apps](https://github.com/KARTIKEYSINGH009/verity)
 
@@ -24,23 +36,24 @@ An OpenAI-compatible gateway that sits between your application and the language
 
 Scorecard RUN-1023: 90.0% of attacks detected (108/120), 10.0% false alarms on benign prompts.
 
-`Python` · `FastAPI` · `scikit-learn` — [Live demo](https://verity-nine-flame.vercel.app)
+`Python` · `FastAPI` · `scikit-learn` · `Groq` — [Live demo](https://verity-nine-flame.vercel.app)
 
-### [Orbely](https://github.com/KARTIKEYSINGH009/orbely)
+### [Orbely — Multi-Agent Workspace Platform](https://github.com/KARTIKEYSINGH009/orbely)
 
-A virtual office for AI agents. A team leader creates a workspace, members connect their AI agents, work moves as structured task handoffs between agents, and humans stay in charge through daily work reports and approval gates. MVP in development.
+A virtual office for AI agents. A team leader creates a workspace, members connect their AI agents, work moves as structured task handoffs between agents, and humans stay in charge through daily work reports and approval gates. Free for now.
 
-`Next.js` · `TypeScript` · `Supabase`
+`TypeScript` · `Next.js 15` · `Supabase` · `Groq` — [Live site](https://orbely.vercel.app)
 
 ## Selected work
 
+- **[Aletheia — AI Answer Engine Rebuild](https://github.com/KARTIKEYSINGH009/aletheia)** — Phase 1 done: reverse-engineered Perplexity's live answer pipeline (ask flow, streaming, citations, follow-ups) from real searches; Phase 2 build not started. `Next.js` · `TypeScript` · `Groq`
 - **[ARGUS — Concurrent Event Investigation Engine](https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine)** — Dependency-free Java CLI that stores security events, evaluates detection rules concurrently, and flags anomalies with explainable reasons. `Java 17` · `Concurrency`
 - **[Student Performance Predictor](https://github.com/KARTIKEYSINGH009/Student-Performance-Predictor)** — Predicts pass/fail from marks, attendance, and study hours with logistic regression and an interactive terminal mode. `Python` · `scikit-learn`
-- **[Mall Items Management System](https://github.com/KARTIKEYSINGH009/Mall-Items-Management-System)** — Console program for mall item management, built with OOP principles. `Python` · `OOP`
-- **[Portfolio](https://github.com/KARTIKEYSINGH009/Portfolio)** — Personal portfolio site, live demos for Verity, Orbely, and more. `HTML`
+- **[Portfolio](https://github.com/KARTIKEYSINGH009/Portfolio)** — Personal portfolio site, live demos for AeroSurrogate, PitWall AI, Verity, and Orbely. `HTML`
 
 ## What I do
 
+- **Automotive AI** — drag surrogates and F1 race strategy (see AeroSurrogate and PitWall AI)
 - **AI voice agents** — receptionist and calling agents built with Retell and Vapi
 - **Workflow automation** — business process automation with n8n
 - **RAG chatbots** — chatbots that answer from your website and documents, built with LangChain
@@ -52,22 +65,18 @@ Available for hire on [Fiverr](https://www.fiverr.com/singhkartikey).
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Python, Java, C++, TypeScript |
-| AI / ML | scikit-learn, pandas, NumPy, LangChain, RAG, LLM evaluation |
+| Languages | Python, Java, C++, TypeScript, JavaScript, SQL |
+| AI / ML | PyTorch, LightGBM, CatBoost, scikit-learn, ONNX, Optuna, LangChain, RAG, LLM evaluation |
 | Voice & Automation | Retell AI, Vapi, n8n, REST APIs |
-| Web & Backend | FastAPI, Next.js, Supabase, HTML / CSS |
+| Web & Backend | Next.js, FastAPI, Supabase, Vercel, Groq, Tailwind CSS |
 | Fundamentals | Data Structures & Algorithms, OOP, Concurrency, Git |
 
 ## Signal
 
+- **AeroSurrogate:** test MAE 0.0077, R² 0.79 on 4,051 DrivAerNet++ designs
+- **PitWall AI:** open Monte Carlo F1 strategist, v0.1.0 public, 26 tests passing
 - **Verity scorecard RUN-1023:** 90.0% of attacks detected (108/120), 10.0% false alarms on benign prompts
 - **Fiverr:** 4 live gigs, AI voice agents, n8n automation, lead generation, LangGraph chatbots
-- **GitHub:** 281 contributions in the last year
-
-## Education
-
-**B.Tech, Computer Science & Engineering (Artificial Intelligence & Machine Learning)**
-VIT Bhopal University
 
 ---
 
@@ -75,5 +84,5 @@ Let's build something. Open to freelance projects, internships, and useful open-
 
 - **Portfolio:** [portfolio-kartikeysingh009.vercel.app](https://portfolio-kartikeysingh009.vercel.app)
 - **Fiverr:** [fiverr.com/singhkartikey](https://www.fiverr.com/singhkartikey)
-- **LinkedIn:** [linkedin.com/in/kartikey-singh-ba8b57390](https://www.linkedin.com/in/kartikey-singh-ba8b57390/)
+- **LinkedIn:** [linkedin.com/in/kartikeysingh-ks07](https://www.linkedin.com/in/kartikeysingh-ks07/)
 - **HackerRank:** [hackerrank.com/profile/kartikey11015](https://www.hackerrank.com/profile/kartikey11015/)
