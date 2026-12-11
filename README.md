@@ -20,7 +20,7 @@ Based in Bhopal, India · [Portfolio](https://portfolio-kartikeysingh009.vercel.
 
 ### [AeroSurrogate — Physics-Informed ML Surrogate for Car Drag](https://github.com/KARTIKEYSINGH009/aerosurrogate)
 
-A machine-learning surrogate that predicts a car's drag coefficient (Cd) from 23 geometry parameters. Per-body LightGBM route, test MAE 0.0077 and R² 0.79 on a 559-design held-out split, trained on 4,051 DrivAerNet++ CFD designs. Live web app with hybrid inference at 0.21 ms.
+A machine-learning surrogate that predicts a car's drag coefficient (Cd) from 23 geometry parameters. Pooled 3-model ensemble (Spline/Poly Ridge + SVR + LightGBM) with wheel-type features, test MAE 0.0052 and R² 0.9168, trained on 4,051 DrivAerNet++ CFD designs. Live web app with inference at ~0.6 ms.
 
 `Python` · `LightGBM` · `PyTorch` · `ONNX` · `FastAPI` — [Live site](https://aerosurrogate.vercel.app)
 
@@ -73,7 +73,7 @@ Available for hire on [Fiverr](https://www.fiverr.com/singhkartikey).
 
 ## Signal
 
-- **AeroSurrogate:** test MAE 0.0077, R² 0.79 on 4,051 DrivAerNet++ designs
+- **AeroSurrogate:** test MAE 0.0052, R² 0.9168 on 4,051 DrivAerNet++ designs
 - **PitWall AI:** open Monte Carlo F1 strategist, v0.1.0 public, 26 tests passing
 - **Verity scorecard RUN-1023:** 90.0% of attacks detected (108/120), 10.0% false alarms on benign prompts
 - **Fiverr:** 4 live gigs, AI voice agents, n8n automation, lead generation, LangGraph chatbots
