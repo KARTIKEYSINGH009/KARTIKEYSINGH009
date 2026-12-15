@@ -5,12 +5,12 @@
 ```python
 kartikey = Developer(
     focus=["automotive AI", "LLM security", "AI voice agents", "workflow automation"],
-    building=["AeroSurrogate", "PitWall AI", "Verity", "Orbely"],
+    building=["AeroSurrogate", "Verity", "Doksim", "Aletheia", "PitWall AI", "Shadovane"],
     open_to=["internships", "freelance", "ambitious products"],
 )
 ```
 
-I build AI systems that do real work: automotive AI, F1 race strategy, LLM security, multi-agent platforms, voice agents, and workflow automation.
+I build AI systems that do real work: automotive AI, F1 race strategy, LLM security, answer engines that trace every claim to its source, conversation reading, multi-agent platforms, voice agents, and workflow automation.
 
 Based in Bhopal, India · [Portfolio](https://portfolio-kartikeysingh009.vercel.app) · [Fiverr](https://www.fiverr.com/singhkartikey) · [LinkedIn](https://www.linkedin.com/in/kartikeysingh-ks07/)
 
@@ -34,7 +34,7 @@ An open Monte Carlo strategist that simulates pit strategy over 5,000 rollouts p
 
 An OpenAI-compatible gateway that sits between your application and the language model. Incoming prompts are screened for prompt-injection and jailbreak attempts (eleven heuristic rules layered with a trained Naive Bayes classifier), outgoing answers are graded for faithfulness by an LLM judge, business policies are enforced on both sides of the call, and every request is written to a trace log.
 
-Scorecard RUN-1023: 90.0% of attacks detected (108/120), 10.0% false alarms on benign prompts.
+Classifier retrained on 4,301 examples, 327 tests passing (internal measurements, not an independent security certification).
 
 `Python` · `FastAPI` · `scikit-learn` · `Groq` — [Live demo](https://verity-nine-flame.vercel.app)
 
@@ -46,14 +46,19 @@ A virtual office for AI agents. A team leader creates a workspace, members conne
 
 ## Selected work
 
-- **[Aletheia — AI Answer Engine Rebuild](https://github.com/KARTIKEYSINGH009/aletheia)** — Phase 1 done: reverse-engineered Perplexity's live answer pipeline (ask flow, streaming, citations, follow-ups) from real searches; Phase 2 build not started. `Next.js` · `TypeScript` · `Groq`
+- **[Doksim — AI That Reads People](https://github.com/KARTIKEYSINGH009/doksim)** — Reads a conversation the way a mentalist would: what the other person wants, fears, and is not saying, with every claim tied to a quoted clue. Built around Sam Bennett, an original psychological-illusionist character. An evidence organiser, not a lie detector: labels only, no percentages, benign alternatives always shown. Animated intro simulation live at [doksim.vercel.app](https://doksim.vercel.app). `Prompt design` · `Research synthesis` · `HTML`
+- **[Aletheia — AI Answer Engine](https://github.com/KARTIKEYSINGH009/aletheia)** — Live answer engine where every claim is traced to its source: claim-by-claim audit stream, verbatim-quote evidence drawers, Paste and Check with diff marks, and Quick / Checked / Deep depths. Reverse-engineered from Perplexity's live answer pipeline, then rebuilt around verification instead of vibes. Live at [aletheia-ochre.vercel.app](https://aletheia-ochre.vercel.app). `TypeScript` · `Vite` · `Groq`
+- **[Shadovane — Inverse Generative Car Designer](https://github.com/KARTIKEYSINGH009/shadovane)** — Most tools go forward: geometry in, drag out. Shadovane goes backward: target drag coefficient in, candidate car geometries out. A conditional VAE learns the DrivAerNet++ geometry space while the frozen AeroSurrogate ensemble acts as the loss. Phase 1 built, code upload in progress. `Python` · `PyTorch` · `VAE`
+- **[SpecBalloon — CAD Drawing Auto-Ballooning](https://github.com/KARTIKEYSINGH009/SpecBalloon)** — Parses 2D engineering drawings, auto-balloons inspection characteristics, and exports AS9102 inspection packages, replacing hours of manual ballooning and spreadsheet entry. `TypeScript` · `React`
+- **[Multi-Agent Debate System](https://github.com/KARTIKEYSINGH009/Multi-Agent-Debate-System)** — Team project: proponent, opponent, and moderator agents debate a premise against retrieved document evidence instead of trusting one model's first answer. I owned the LangChain agent layer. `Python` · `LangChain` · `ChromaDB` · `Streamlit`
 - **[ARGUS — Concurrent Event Investigation Engine](https://github.com/KARTIKEYSINGH009/ARGUS-Concurrent-Event-Investigation-Engine)** — Dependency-free Java CLI that stores security events, evaluates detection rules concurrently, and flags anomalies with explainable reasons. `Java 17` · `Concurrency`
 - **[Student Performance Predictor](https://github.com/KARTIKEYSINGH009/Student-Performance-Predictor)** — Predicts pass/fail from marks, attendance, and study hours with logistic regression and an interactive terminal mode. `Python` · `scikit-learn`
 - **[Portfolio](https://github.com/KARTIKEYSINGH009/Portfolio)** — Personal portfolio site, live demos for AeroSurrogate, PitWall AI, Verity, and Orbely. `HTML`
 
 ## What I do
 
-- **Automotive AI** — drag surrogates and F1 race strategy (see AeroSurrogate and PitWall AI)
+- **Automotive AI** — drag surrogates, inverse generative design, and F1 race strategy (see AeroSurrogate, Shadovane, and PitWall AI)
+- **AI answer engines** — claim-by-claim verification with quoted evidence (see Aletheia)
 - **AI voice agents** — receptionist and calling agents built with Retell and Vapi
 - **Workflow automation** — business process automation with n8n
 - **RAG chatbots** — chatbots that answer from your website and documents, built with LangChain
@@ -75,7 +80,7 @@ Available for hire on [Fiverr](https://www.fiverr.com/singhkartikey).
 
 - **AeroSurrogate:** test MAE 0.0052, R² 0.9168 on 4,051 DrivAerNet++ designs
 - **PitWall AI:** open Monte Carlo F1 strategist, v0.1.0 public, 26 tests passing
-- **Verity scorecard RUN-1023:** 90.0% of attacks detected (108/120), 10.0% false alarms on benign prompts
+- **Verity:** classifier retrained on 4,301 examples, 327 tests passing (internal measurements)
 - **Fiverr:** 4 live gigs, AI voice agents, n8n automation, lead generation, LangGraph chatbots
 
 ---
