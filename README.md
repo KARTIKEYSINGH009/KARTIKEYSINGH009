@@ -12,7 +12,7 @@ kartikey = Developer(
 
 I build AI systems that do real work: automotive AI, F1 race strategy, LLM security, answer engines that trace every claim to its source, conversation reading, multi-agent platforms, voice agents, and workflow automation.
 
-Based in Bhopal, India · [Portfolio](https://portfolio-kartikeysingh009.vercel.app) · [Fiverr](https://www.fiverr.com/singhkartikey) · [LinkedIn](https://www.linkedin.com/in/kartikeysingh-ks07/)
+Based in Bhopal, India · [Portfolio](https://developer-kartikey.vercel.app) · [Fiverr](https://www.fiverr.com/singhkartikey) · [LinkedIn](https://www.linkedin.com/in/kartikeysingh-ks07/)
 
 ---
 
@@ -34,7 +34,7 @@ An open Monte Carlo strategist that simulates pit strategy over 5,000 rollouts p
 
 An OpenAI-compatible gateway that sits between your application and the language model. Incoming prompts are screened for prompt-injection and jailbreak attempts (eleven heuristic rules layered with a trained Naive Bayes classifier), outgoing answers are graded for faithfulness by an LLM judge, business policies are enforced on both sides of the call, and every request is written to a trace log.
 
-Classifier retrained on 4,301 examples, 327 tests passing (internal measurements, not an independent security certification).
+Classifier retrained on 4,301 examples, 356 tests passing (internal measurements, not an independent security certification).
 
 `Python` · `FastAPI` · `scikit-learn` · `Groq` — [Live demo](https://verity-nine-flame.vercel.app)
 
@@ -80,14 +80,14 @@ Available for hire on [Fiverr](https://www.fiverr.com/singhkartikey).
 
 - **AeroSurrogate:** test MAE 0.0052, R² 0.9168 on 4,051 DrivAerNet++ designs
 - **PitWall AI:** open Monte Carlo F1 strategist, v0.1.0 public, 26 tests passing
-- **Verity:** classifier retrained on 4,301 examples, 327 tests passing (internal measurements)
+- **Verity:** classifier retrained on 4,301 examples, 356 tests passing (internal measurements)
 - **Fiverr:** 4 live gigs, AI voice agents, n8n automation, lead generation, LangGraph chatbots
 
 ---
 
 Let's build something. Open to freelance projects, internships, and useful open-source work.
 
-- **Portfolio:** [portfolio-kartikeysingh009.vercel.app](https://portfolio-kartikeysingh009.vercel.app)
+- **Portfolio:** [developer-kartikey.vercel.app](https://developer-kartikey.vercel.app)
 - **Fiverr:** [fiverr.com/singhkartikey](https://www.fiverr.com/singhkartikey)
 - **LinkedIn:** [linkedin.com/in/kartikeysingh-ks07](https://www.linkedin.com/in/kartikeysingh-ks07/)
 - **HackerRank:** [hackerrank.com/profile/kartikey11015](https://www.hackerrank.com/profile/kartikey11015/)
